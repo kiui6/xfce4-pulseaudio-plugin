@@ -1,5 +1,7 @@
 [![License](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://gitlab.xfce.org/panel-plugins/xfce4-pulseaudio-plugin/-/blob/master/COPYING)
 
+MERGED IN [0.5.2](https://gitlab.xfce.org/panel-plugins/xfce4-pulseaudio-plugin/-/merge_requests/92)
+
 # xfce4-pulseaudio-plugin
 
 The Xfce PulseAudio Plugin is a plugin for the Xfce panel which provides a
